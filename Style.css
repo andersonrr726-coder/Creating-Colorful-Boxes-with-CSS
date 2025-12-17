@@ -1,0 +1,83 @@
+
+box1{
+    color:white;
+    text-align:center;
+    text-decoration:underline;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-style:oblique;
+    font-weight: bolder;
+    font-size:25px;
+    font-family:Arial;
+    background-color:rgba(110, 130, 192, 0.53);
+    border: 10px groove rgb(117, 156, 168);
+    padding:100px;
+    margin-top: 30px;
+}
+ 
+ 
+.box2{
+    color:rgba(31, 24, 15, 0.553);
+    text-align: center;
+    text-transform:none;
+    letter-spacing:2px;
+    font-style:oblique;
+    font-weight:normal;
+    font-size:20px;
+    font-family:Arial;
+    background-color:rgb(59, 112, 84);
+    border: 30px solid rgb(69, 4, 4);
+    padding:30px;
+    margin-top: 50px;
+}
+ 
+.box3{
+    color:rgb(0, 0, 0);
+    text-align: center;
+    text-decoration:none;
+    text-transform:normal;
+    letter-spacing: 0px;
+    font-style:italic;
+    font-weight: lighter;
+    font-size:30px;
+    font-family:'Georgia';
+    background-color:rgb(20, 219, 233);
+    border: 3px dashed rgb(244, 86, 228);
+    padding:60px;
+    margin-top: 80px;
+}
+ 
+.box4{
+    color:rgb(126, 59, 129);
+    text-align: center;
+    text-decoration:underline overline;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-style:oblique;
+    font-weight:bold;
+    font-size:22px;
+    font-family:'Times new roman';
+    background-color:rgb(240, 223, 223);
+    border: 3px dotted rgb(126, 59, 129);
+    padding:90px;
+    margin-top: 67px;
+}
+ 
+ 
+.box5{
+    color:rgb(0, 0, 0);
+    text-align: center;
+    text-decoration:line-through;
+    text-transform:none;
+    letter-spacing:4px;
+    font-style:oblique;
+    font-weight:bolder;
+    font-size:28px;
+    font-family:Arial;
+    background-color:rgb(215, 30, 30);
+    border: 3px solid rgb(79, 32, 79);
+    padding:110px;
+    margin-top: 45px;
+}
+ 
+
